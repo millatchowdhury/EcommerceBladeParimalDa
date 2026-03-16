@@ -1,0 +1,12 @@
+@extends('Frontend.layouts.master')
+@section('content')
+    <div class="main-content">
+        <div class="row">
+            <div class="col-xl-12">
+                <h1>Contact Page</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis tempora quae exercitationem beatae enim, quas vel libero odit asperiores debitis consequatur, maiores et eaque excepturi alias obcaecati! Ipsa aliquam veritatis iure dolore sequi nobis cupiditate veniam odit accusantium nemo voluptatem consequatur labore totam ut deserunt corrupti minus quo ducimus eius ab cumque, molestias cum adipisci molestiae? Hic voluptate cum nam recusandae expedita totam quos ratione natus assumenda iusto dolore cumque illum explicabo consequuntur, aut nesciunt facere quasi aliquam. Voluptates quod officia quibusdam pariatur ipsum, perspiciatis earum ex? Aliquid architecto incidunt nam, a nesciunt autem aspernatur veritatis quaerat minus repudiandae, expedita labore esse tempora voluptas et iure nobis dolore temporibus ex. Praesentium, iusto quaerat? Repudiandae, vel odit. Doloribus expedita asperiores vitae vel autem? Reiciendis vero nostrum esse nesciunt, aut id similique eius, quo odio, quibusdam minus labore ullam molestias odit blanditiis ad repellat! Amet, ut corporis, iusto nostrum architecto ab optio officia voluptas inventore illum autem quia itaque excepturi numquam iste alias. Iusto a accusantium eligendi dicta rerum quisquam eos temporibus ipsa? Omnis minus, porro quas nemo quo at a vero beatae optio consectetur corrupti nulla. Totam corporis, harum fuga, cumque eos quibusdam corrupti ad obcaecati molestias assumenda adipisci eveniet odio doloribus itaque aliquid provident, voluptatem odit sit enim ipsa consectetur. Quas dolorum minus maxime corporis, laboriosam ea deleniti sint animi minima quae culpa itaque, laudantium, accusantium ipsum sed maiores praesentium qui earum delectus magni nisi harum? Quaerat facere quasi aperiam ab illo quae aut voluptas odio sed dolores. Quia voluptate, veniam sunt necessitatibus quod ex neque. Omnis possimus temporibus modi vel impedit iste iure non, amet voluptate! Eaque inventore est amet, doloremque aut saepe ipsa delectus quibusdam repellendus dignissimos sint praesentium nesciunt dolores cum? Quas ad repudiandae obcaecati? Laborum quo eius sapiente itaque atque quod obcaecati nobis voluptatibus voluptate rem.</p>
+            </div>
+        </div>
+    </div>
+
+@endsection
