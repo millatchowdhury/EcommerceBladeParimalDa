@@ -14,8 +14,16 @@
         @foreach ($products as $product)
         <div class="col-xl-4">
             <div class="card" style="width: 18rem;">
+                @php
+                    $i = 1;
+                @endphp
                 @foreach ($product->product_image as $image)
-                    <img src="{{ asset('images/products/'.$image->image) }}" class="card-img-top" alt="">
+                    @if ($i > 0)
+                        <img src="{{ asset('images/products/'.$image->image) }}" class="card-img-top" alt="">
+                    @endif
+                    @php
+                        $i--;
+                    @endphp
                 @endforeach
                 
                 
